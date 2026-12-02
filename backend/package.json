@@ -1,0 +1,22 @@
+{
+  "name": "morocco-plus-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API and push relay for Morocco+ national teams app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "firebase-admin": "^13.6.0",
+    "helmet": "^8.1.0",
+    "rss-parser": "^3.13.0"
+  }
+}

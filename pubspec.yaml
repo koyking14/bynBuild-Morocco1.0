@@ -1,0 +1,30 @@
+name: morocco_plus
+description: Morocco national teams fixtures, results and official updates.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: 1.0.8
+  http: 1.6.0
+  intl: 0.20.2
+  shared_preferences: 2.5.6
+  firebase_core: 5.2.0
+  firebase_messaging: 17.1.0
+  onesignal_flutter: 5.8.0
+  flutter_local_notifications: 19.5.0
+  url_launcher: 6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true
